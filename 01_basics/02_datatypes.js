@@ -21,3 +21,4 @@ let isloggedIn = false //boolean
 console.log(typeof age);
 console.log(typeof null);       //object
 console.log(typeof undefined);  //undefinedtypes
+console.log(typeof 22);
